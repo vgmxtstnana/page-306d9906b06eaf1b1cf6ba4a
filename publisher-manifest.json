@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "54dde7391b6219d0fec8b940",
+  "owner": "vgmxtstnana",
+  "repo": "page-306d9906b06eaf1b1cf6ba4a",
+  "title": "ZapZing",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "306d9906b06eaf1b1cf6ba4a",
+      "a": "ZapZing",
+      "b": "2027最新官网",
+      "entity": "ZapZing",
+      "brand": "ZapZing",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ab1c081cc572ce033c5d6b039c37802aefe3cfb13ceddd2a13567da04fda6802",
+      "content": {
+        "primary_entity": "ZapZing",
+        "keyword1": "ZapZing",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，ZapZing 提供基础版、旗舰版与团队版三档海外加速方案，分别对应 3 台、5 台与 20 台设备同时在线。基础版月付 ¥15 含 100GB 流量，旗舰版月付 ¥35 含 300GB 并搭载 IPLC 专线，团队版月付 ¥85 含 1000GB 与 VIP 高带宽节点，年付可省两个月费用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，流量按需分配",
+          "AI_HERO_INTRO": "ZapZing 面向需要稳定海外连接的用户，提供按月或按年订阅的加速套餐。基础版满足个人轻量使用，旗舰版适合流媒体与游戏双需求，团队版面对多人共享场景。选择时先确认常用设备数量与每月流量消耗，再决定套餐档位。",
+          "AI_VISUAL_TITLE": "ZapZing 订阅方案速览",
+          "AI_HIGHLIGHT_1": "三档套餐按设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版搭载 IPLC 专线",
+          "AI_HIGHLIGHT_3": "年付方案免两月费用",
+          "AI_FEATURES_TITLE": "订阅要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度与订阅周期三个角度挑选合适档位。",
+          "AI_FEATURE_TITLE_1": "按设备选档",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按同时在线设备数对应选择。",
+          "AI_FEATURE_TITLE_2": "流量匹配场景",
+          "AI_FEATURE_TEXT_2": "100GB 适合轻量浏览，300GB 覆盖日常流媒体，1000GB 应对团队共享。",
+          "AI_FEATURE_TITLE_3": "年付更省",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供年付价格，相当于用十个月费用获得十二个月服务。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "ZapZing 订阅可通过常见代理客户端导入使用，具体适配版本请查阅对应客户端文档。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按设备与流量需求对号入座。",
+          "AI_GUIDE_TITLE": "订阅三步走",
+          "AI_GUIDE_INTRO": "从确认需求到完成配置，按顺序操作即可。",
+          "AI_STEP_TITLE_1": "确认需求",
+          "AI_STEP_TEXT_1": "统计常用设备数量与每月流量消耗，对照三档套餐的数值确定档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本满足 ZapZing 订阅导入条件，避免配置中断。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "依照所用客户端文档，将订阅链接粘贴至对应位置并更新节点列表。",
+          "AI_CLOSING_TITLE": "选对档位，连接更顺手",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定 ZapZing 套餐，随后按客户端文档完成订阅导入。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、流量与付费周期。",
+          "AI_FAQ_QUESTION_1": "ZapZing 的订阅链接如何导入客户端？",
+          "AI_FAQ_ANSWER_1": "在购买后获取订阅链接，打开所用客户端，选择从链接或剪贴板导入订阅，保存后更新节点列表即可。不同客户端导入方式略有差异，请参照对应客户端文档操作。",
+          "AI_FAQ_QUESTION_2": "一个套餐能同时在线多少台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。若家里有手机、平板、电脑多台同时使用，建议至少选择旗舰版。",
+          "AI_FAQ_QUESTION_3": "每月流量用超了怎么办？",
+          "AI_FAQ_ANSWER_3": "各档位按月提供 100GB、300GB 或 1000GB 流量。接近上限时可暂停大流量下载，或在下一计费周期升级到更高档位。",
+          "AI_FAQ_QUESTION_4": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_4": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月；按年付分别为 ¥150/年、¥350/年、¥850/年，长期使用年付月均支出更低。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版的线路有什么不同？",
+          "AI_FAQ_ANSWER_5": "旗舰版配置 IPLC 专线节点并针对游戏加速优化，团队版提供 VIP 专属高带宽节点并支持企业定制路由，适合对线路稳定性要求更高或多人共享的场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--vpn-0w2et10mvkyb.com",
+    "host": "xn--vpn-0w2et10mvkyb.com"
+  },
+  "file_hashes": {
+    "index.html": "deb9a99a1c953e7c1a87adb7c5be9a79aa54025af43684bb772a6060592fede6",
+    "sitemap.xml": "cd211ff29488134816dc01f38bb676f0ea4884e4d62ad139a623910ccc81033d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b3e6d2807c280e89bec4f4e9ec638d3657746cb73276f205f6ca19f4d0bb024c",
+    "robots.txt": "0568686159914af3f60bcaf0dab0f67985b3a1fd370b56f660cc852abb385959",
+    "a7deea842a125d55aa2d80738c363cdb.txt": "364d6a196728dbe66bd1ef6e97dcc5723a38ea85f4281a63324beaad61916413"
+  },
+  "revision": "3d6f74a033be62c282248d7507723ece32565411bc18cfd9fd7e2e5e5a1220c8"
+}

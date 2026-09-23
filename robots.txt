@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--vpn-0w2et10mvkyb.com/sitemap.xml
